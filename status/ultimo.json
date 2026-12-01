@@ -1,20 +1,19 @@
 {
  "formato": 2,
  "run": {
-  "id": "45453232734",
-  "numero": 68,
+  "id": "46722037303",
+  "numero": 81,
   "branch": "main",
   "commit": "a5a9d66",
   "evento": "workflow_dispatch",
-  "url": "https://github.com/FARMAI-GIT/farmai-mvp/actions/runs/45453232734",
-  "concluidoEm": "2026-11-24T17:52:53.979Z",
-  "conclusao": "failure"
+  "url": "https://github.com/FARMAI-GIT/farmai-mvp/actions/runs/46722037303",
+  "concluidoEm": "2026-12-01T19:05:12.312Z",
+  "conclusao": "success"
  },
  "totais": {
-  "passou": 20,
+  "passou": 22,
   "pendente": 83,
-  "pulado": 1,
-  "falhou": 2
+  "pulado": 1
  },
  "tags": {
   "H21-CA01": [
@@ -140,13 +139,13 @@
    ]
   },
   "GD-LGPD-01": {
-   "status": "falhou",
+   "status": "passou",
    "historias": [
     "H02"
    ]
   },
   "GD-LGPD-02": {
-   "status": "falhou",
+   "status": "passou",
    "historias": [
     "H02"
    ]

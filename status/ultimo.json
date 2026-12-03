@@ -1,13 +1,13 @@
 {
  "formato": 2,
  "run": {
-  "id": "47203677314",
-  "numero": 96,
+  "id": "47212075523",
+  "numero": 97,
   "branch": "specs/achados-homologacao",
-  "commit": "e00df63",
+  "commit": "d4ab307",
   "evento": "pull_request",
-  "url": "https://github.com/FARMAI-GIT/farmai-mvp/actions/runs/47203677314",
-  "concluidoEm": "2026-12-03T21:12:30.471Z",
+  "url": "https://github.com/FARMAI-GIT/farmai-mvp/actions/runs/47212075523",
+  "concluidoEm": "2026-12-03T21:57:52.950Z",
   "conclusao": "success"
  },
  "totais": {

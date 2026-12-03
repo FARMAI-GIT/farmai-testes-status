@@ -1,13 +1,13 @@
 {
  "formato": 2,
  "run": {
-  "id": "47184077894",
-  "numero": 95,
-  "branch": "farmai/padroes-comunicacao-v1.2",
-  "commit": "0b9402d",
+  "id": "47203677314",
+  "numero": 96,
+  "branch": "specs/achados-homologacao",
+  "commit": "e00df63",
   "evento": "pull_request",
-  "url": "https://github.com/FARMAI-GIT/farmai-mvp/actions/runs/47184077894",
-  "concluidoEm": "2026-12-03T19:22:26.308Z",
+  "url": "https://github.com/FARMAI-GIT/farmai-mvp/actions/runs/47203677314",
+  "concluidoEm": "2026-12-03T21:12:30.471Z",
   "conclusao": "success"
  },
  "totais": {

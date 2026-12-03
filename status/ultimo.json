@@ -1,13 +1,13 @@
 {
  "formato": 2,
  "run": {
-  "id": "47144105957",
-  "numero": 92,
-  "branch": "farmai/padroes-comunicacao-v1.1",
-  "commit": "b9415fa",
+  "id": "47155992428",
+  "numero": 93,
+  "branch": "fornecedor/bloco-2-parte-1",
+  "commit": "5983003",
   "evento": "pull_request",
-  "url": "https://github.com/FARMAI-GIT/farmai-mvp/actions/runs/47144105957",
-  "concluidoEm": "2026-12-03T15:55:12.577Z",
+  "url": "https://github.com/FARMAI-GIT/farmai-mvp/actions/runs/47155992428",
+  "concluidoEm": "2026-12-03T16:54:48.398Z",
   "conclusao": "success"
  },
  "totais": {

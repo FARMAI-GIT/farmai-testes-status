@@ -1,13 +1,13 @@
 {
  "formato": 2,
  "run": {
-  "id": "47715287355",
-  "numero": 101,
-  "branch": "specs/estudo-ifood-entrega",
-  "commit": "9eff00d",
+  "id": "47717880738",
+  "numero": 102,
+  "branch": "specs/achados-duvidas-0612",
+  "commit": "5393537",
   "evento": "pull_request",
-  "url": "https://github.com/FARMAI-GIT/farmai-mvp/actions/runs/47715287355",
-  "concluidoEm": "2026-12-06T23:18:35.651Z",
+  "url": "https://github.com/FARMAI-GIT/farmai-mvp/actions/runs/47717880738",
+  "concluidoEm": "2026-12-06T23:44:20.375Z",
   "conclusao": "success"
  },
  "totais": {

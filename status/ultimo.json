@@ -1,13 +1,13 @@
 {
  "formato": 2,
  "run": {
-  "id": "49322743181",
-  "numero": 128,
+  "id": "49347123798",
+  "numero": 129,
   "branch": "fornecedor/bloco-2-parte-1",
-  "commit": "be4d578",
+  "commit": "63cf681",
   "evento": "pull_request",
-  "url": "https://github.com/FARMAI-GIT/farmai-mvp/actions/runs/49322743181",
-  "concluidoEm": "2026-12-14T15:32:32.365Z",
+  "url": "https://github.com/FARMAI-GIT/farmai-mvp/actions/runs/49347123798",
+  "concluidoEm": "2026-12-14T17:25:12.030Z",
   "conclusao": "success"
  },
  "totais": {

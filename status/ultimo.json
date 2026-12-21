@@ -1,13 +1,13 @@
 {
  "formato": 2,
  "run": {
-  "id": "50803856403",
-  "numero": 145,
-  "branch": "fornecedor/instrucoes-ia-v1",
-  "commit": "5631ed2",
+  "id": "50805428099",
+  "numero": 146,
+  "branch": "fornecedor/bloco-3",
+  "commit": "41b6641",
   "evento": "pull_request",
-  "url": "https://github.com/FARMAI-GIT/farmai-mvp/actions/runs/50803856403",
-  "concluidoEm": "2026-12-21T12:48:08.182Z",
+  "url": "https://github.com/FARMAI-GIT/farmai-mvp/actions/runs/50805428099",
+  "concluidoEm": "2026-12-21T12:57:21.428Z",
   "conclusao": "success"
  },
  "totais": {
